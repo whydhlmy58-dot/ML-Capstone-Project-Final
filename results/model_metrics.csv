@@ -1,0 +1,9 @@
+Task,Metric,Value
+Regression - Linear Regression,MSE,19931948554.311684
+Regression - Linear Regression,RMSE,141180.55303161155
+Regression - Linear Regression,R2,0.032535885266378406
+Classification - Decision Tree,Accuracy,0.7455029980013325
+Classification - Decision Tree,Precision (Completed),0.8537549407114624
+Classification - Decision Tree,Recall (Completed),0.845732184808144
+Clustering - K-Means,Chosen K,4.0
+Clustering - K-Means,Silhouette Score,0.14297015939751506
